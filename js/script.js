@@ -331,7 +331,7 @@ const projectDetailsData = {
     },
     tugas_semester_4: {
         title: "Tugas Akhir Pemrograman Web 1",
-        subtitle: "Aplikasi Web Akademik",
+        subtitle: "Website Akademik",
         image: "PROJEK/tugas semester 4.png",
         description: "Proyek pengembangan front-end yang dibuat untuk memenuhi tugas akademik, mendemonstrasikan kemampuan inti dalam desain antarmuka pengguna dan responsivitas web.",
         features: [
@@ -379,9 +379,9 @@ const projectDetailsData = {
     },
     deteksi_diabetes: {
         title: "Website Prediksi Diabetes",
-        subtitle: "Aplikasi Web Prediksi Risiko Diabetes Berbasis Docker",
+        subtitle: "Website Prediksi Risiko Diabetes Berbasis Docker",
         image: "PROJEK/website pendeteksi diabetes.PNG",
-        description: "Aplikasi web kesehatan interaktif berbasis Machine Learning untuk melakukan deteksi dini risiko diabetes berdasarkan parameter klinis pengguna. Seluruh sistem dikemas dan dijalankan menggunakan Docker Container guna memastikan keandalan, portabilitas lintas lingkungan, dan isolasi dependensi runtime secara optimal.",
+        description: "Website kesehatan interaktif berbasis Machine Learning untuk melakukan deteksi dini risiko diabetes berdasarkan parameter klinis pengguna. Seluruh sistem dikemas dan dijalankan menggunakan Docker Container guna memastikan keandalan, portabilitas lintas lingkungan, dan isolasi dependensi runtime secara optimal.",
         features: [
             "Prediksi dini risiko diabetes berdasarkan input data medis dan parameter kesehatan pengguna.",
             "Integrasi model Machine Learning untuk klasifikasi risiko yang akurat dan responsif.",
